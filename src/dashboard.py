@@ -1,3 +1,5 @@
+import traceback
+
 import customtkinter as ctk
 from tkinter import ttk, messagebox
 
@@ -6,6 +8,14 @@ from matplotlib.backends.backend_tkagg import FigureCanvasTkAgg
 
 from database import Database
 from theme import *
+
+from jobs import Jobs
+from candidates import Candidate
+from applications1 import Applications
+from analytics import Analytics
+from reports import Reports
+from resume_parser import ResumeParser
+from recommendation import Recommendation
 
 
 class Dashboard:
@@ -94,27 +104,27 @@ class Dashboard:
 
         subtitle.pack(pady=(0,30))
 
-        menu = [
+        buttons = [
 
-            "🏠 Dashboard",
-            "💼 Jobs",
-            "👥 Candidates",
-            "📄 Applications",
-            "📂 Resume Parser",
-            "🤖 AI Ranking",
-            "📊 Analytics",
-            "📑 Reports",
-            "⚙ Settings"
+        ("🏠 Dashboard", self.open_dashboard),
+        ("💼 Jobs", self.open_jobs),
+        ("👥 Candidates", self.open_candidates),
+        ("📄 Applications", self.open_applications),
+        ("📂 Resume Parser", self.open_resume),
+        ("🤖 AI Ranking", self.open_ai),
+        ("📊 Analytics", self.open_analytics),
+        ("📑 Reports", self.open_reports),
+        ("⚙ Settings", self.open_settings)
 
         ]
 
-        for item in menu:
+        for text, command in buttons:
 
-            button = ctk.CTkButton(
+            ctk.CTkButton(
 
                 self.sidebar,
 
-                text=item,
+                text=text,
 
                 width=200,
 
@@ -124,11 +134,11 @@ class Dashboard:
 
                 hover_color="#2F5D92",
 
-                anchor="w"
+                anchor="w",
 
-            )
+                command=command
 
-            button.pack(pady=6)
+            ).pack(pady=6)
 
         logout = ctk.CTkButton(
 
@@ -378,7 +388,7 @@ class Dashboard:
 
         query = """
         SELECT status, COUNT(*) AS total
-        FROM applications
+        FROM applications1
         GROUP BY status
         """
 
@@ -607,23 +617,23 @@ class Dashboard:
             )["total"]
 
             applications = self.db.fetch_one(
-                "SELECT COUNT(*) AS total FROM applications"
+                "SELECT COUNT(*) AS total FROM applications1"
             )["total"]
 
             selected = self.db.fetch_one(
-                "SELECT COUNT(*) AS total FROM applications WHERE status='Selected'"
+                "SELECT COUNT(*) AS total FROM applications1 WHERE status='Selected'"
             )["total"]
 
             pending = self.db.fetch_one(
                 """
                 SELECT COUNT(*) AS total
-                FROM applications
+                FROM applications1
                 WHERE status IN ('Applied', 'Shortlisted', 'Interview')
                 """
             )["total"]
 
             rejected = self.db.fetch_one(
-                "SELECT COUNT(*) AS total FROM applications WHERE status='Rejected'"
+                "SELECT COUNT(*) AS total FROM applications1 WHERE status='Rejected'"
             )["total"]
 
             self.jobs_value.configure(text=jobs)
@@ -647,7 +657,7 @@ class Dashboard:
                 c.experience,
                 a.status
 
-            FROM applications a
+            FROM applications1     a
 
             JOIN candidates c
             ON a.candidate_id = c.candidate_id
@@ -678,11 +688,13 @@ class Dashboard:
                 )
             self.draw_graphs()
 
-        except Exception as e:
+            import traceback
 
+        except Exception:
+            traceback.print_exc()
             messagebox.showerror(
                 "Database Error",
-                str(e)
+                traceback.format_exc()
             )
 
 
@@ -720,14 +732,13 @@ class Dashboard:
 
     def logout(self):
 
-        answer = messagebox.askyesno(
-            "Logout",
-            "Do you want to logout?"
-        )
-
-        if answer:
+        if messagebox.askyesno("Logout","Do you want to logout?"):
 
             self.window.destroy()
+
+            from login import LoginApp
+
+            LoginApp().run()
 
 
     # ======================================================
@@ -735,33 +746,72 @@ class Dashboard:
     # ======================================================
 
     def open_dashboard(self):
-        pass
+        self.load_dashboard()
 
     def open_jobs(self):
-        pass
+
+        win = ctk.CTkToplevel(self.window)
+
+        Jobs(win)
+
 
     def open_candidates(self):
-        pass
+
+        win = ctk.CTkToplevel(self.window)
+
+        Candidate(win)
+
 
     def open_applications(self):
-        pass
+
+        win = ctk.CTkToplevel(self.window)
+
+        Applications(win)
+
 
     def open_resume(self):
-        pass
+
+        win = ctk.CTkToplevel(self.window)
+
+        ResumeParser(win)
+
 
     def open_ai(self):
-        pass
+
+        win = ctk.CTkToplevel(self.window)
+
+        Recommendation(win)
+
 
     def open_analytics(self):
-        pass
+
+        win = ctk.CTkToplevel(self.window)
+
+        Analytics(win)
+
 
     def open_reports(self):
-        pass
+
+        win = ctk.CTkToplevel(self.window)
+
+        Reports(win)
+
 
     def open_settings(self):
-        pass
 
+        messagebox.showinfo(
+            "Settings",
+            """
+            HireSense v1.0
 
+            Developer : Sreeja
+            Theme : Light
+            Database : MySQL
+            Framework : CustomTkinter
+
+            Settings will be available in future updates.
+            """
+            )
 
 # ==========================================
 # TEST DASHBOARD

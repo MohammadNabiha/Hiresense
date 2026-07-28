@@ -1,0 +1,8 @@
+customtkinter
+mysql-connector-python
+pandas
+matplotlib
+pdfplumber
+python-docx
+Pillow
+PyPDF2

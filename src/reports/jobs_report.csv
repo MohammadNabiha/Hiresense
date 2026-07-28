@@ -1,0 +1,8 @@
+job_id,job_title,department,experience_required,required_skills,job_description,salary,location,deadline,vacancies,status,posted_by,created_at
+6,Python Developer,IT,2,"[""Python"", ""SQL"", ""Pandas""]",Python backend developer,6 LPA,Hyderabad,2026-09-30,3,Open,1.0,2026-07-26 22:26:43
+7,Data Analyst,Data Science,1,"[""Python"", ""Excel"", ""SQL"", ""Power BI""]",Data analyst role,5 LPA,Hyderabad,2026-09-20,2,Open,2.0,2026-07-26 22:26:43
+8,Java Developer,IT,2,"[""Java"", ""Spring"", ""SQL""]",Java developer,6.5 LPA,Bangalore,2026-10-01,4,Open,2.0,2026-07-26 22:26:43
+9,HR Executive,HR,1,"[""Communication"", ""MS Office""]",HR hiring,4 LPA,Hyderabad,2026-09-15,2,Open,1.0,2026-07-26 22:26:43
+10,Frontend Developer,IT,1,"[""HTML"", ""CSS"", ""JavaScript"", ""React""]",Frontend,5.5 LPA,Pune,2026-09-18,3,Open,3.0,2026-07-26 22:26:43
+11,Python Developer,IT,2,"[""Python"", ""HTML"", ""SQL"", ""Flask""]","Experienced Java developer required for enterprise application development.
+",65000,Hyderabad,2026-10-15,5,Open,,2026-07-28 11:34:47

@@ -1,0 +1,302 @@
+candidate_id,job_id,name,email,phone,education,college,experience,skills,certifications,projects,resume_path,source,applied_date
+602,2.0,Candidate 1,candidate1@mail.com,9000000001,B.Tech,College 2,2.0,"Python,Excel,SQL",Python Cert,Project 1,resumes/candidate1.pdf,LinkedIn,2026-07-20
+603,3.0,Candidate 2,candidate2@mail.com,9000000002,B.Tech,College 3,3.0,"Java,Spring,SQL",Python Cert,Project 2,resumes/candidate2.pdf,LinkedIn,2026-07-20
+604,4.0,Candidate 3,candidate3@mail.com,9000000003,B.Tech,College 4,4.0,"HTML,CSS,JavaScript",Python Cert,Project 3,resumes/candidate3.pdf,LinkedIn,2026-07-20
+605,5.0,Candidate 4,candidate4@mail.com,9000000004,B.Tech,College 5,5.0,"React,JavaScript,HTML",Python Cert,Project 4,resumes/candidate4.pdf,LinkedIn,2026-07-20
+606,1.0,Candidate 5,candidate5@mail.com,9000000005,B.Tech,College 6,1.0,"Power BI,Excel,SQL",Python Cert,Project 5,resumes/candidate5.pdf,LinkedIn,2026-07-20
+607,2.0,Candidate 6,candidate6@mail.com,9000000006,B.Tech,College 7,2.0,"Machine Learning,Python,Pandas",Python Cert,Project 6,resumes/candidate6.pdf,LinkedIn,2026-07-20
+608,3.0,Candidate 7,candidate7@mail.com,9000000007,B.Tech,College 8,3.0,"Python,SQL,Pandas",Python Cert,Project 7,resumes/candidate7.pdf,LinkedIn,2026-07-20
+609,4.0,Candidate 8,candidate8@mail.com,9000000008,B.Tech,College 9,4.0,"Python,Excel,SQL",Python Cert,Project 8,resumes/candidate8.pdf,LinkedIn,2026-07-20
+610,5.0,Candidate 9,candidate9@mail.com,9000000009,B.Tech,College 10,5.0,"Java,Spring,SQL",Python Cert,Project 9,resumes/candidate9.pdf,LinkedIn,2026-07-20
+611,1.0,Candidate 10,candidate10@mail.com,9000000010,B.Tech,College 11,1.0,"HTML,CSS,JavaScript",Python Cert,Project 10,resumes/candidate10.pdf,LinkedIn,2026-07-20
+612,2.0,Candidate 11,candidate11@mail.com,9000000011,B.Tech,College 12,2.0,"React,JavaScript,HTML",Python Cert,Project 11,resumes/candidate11.pdf,LinkedIn,2026-07-20
+613,3.0,Candidate 12,candidate12@mail.com,9000000012,B.Tech,College 13,3.0,"Power BI,Excel,SQL",Python Cert,Project 12,resumes/candidate12.pdf,LinkedIn,2026-07-20
+614,4.0,Candidate 13,candidate13@mail.com,9000000013,B.Tech,College 14,4.0,"Machine Learning,Python,Pandas",Python Cert,Project 13,resumes/candidate13.pdf,LinkedIn,2026-07-20
+615,5.0,Candidate 14,candidate14@mail.com,9000000014,B.Tech,College 15,5.0,"Python,SQL,Pandas",Python Cert,Project 14,resumes/candidate14.pdf,LinkedIn,2026-07-20
+616,1.0,Candidate 15,candidate15@mail.com,9000000015,B.Tech,College 16,1.0,"Python,Excel,SQL",Python Cert,Project 15,resumes/candidate15.pdf,LinkedIn,2026-07-20
+617,2.0,Candidate 16,candidate16@mail.com,9000000016,B.Tech,College 17,2.0,"Java,Spring,SQL",Python Cert,Project 16,resumes/candidate16.pdf,LinkedIn,2026-07-20
+618,3.0,Candidate 17,candidate17@mail.com,9000000017,B.Tech,College 18,3.0,"HTML,CSS,JavaScript",Python Cert,Project 17,resumes/candidate17.pdf,LinkedIn,2026-07-20
+619,4.0,Candidate 18,candidate18@mail.com,9000000018,B.Tech,College 19,4.0,"React,JavaScript,HTML",Python Cert,Project 18,resumes/candidate18.pdf,LinkedIn,2026-07-20
+620,5.0,Candidate 19,candidate19@mail.com,9000000019,B.Tech,College 20,5.0,"Power BI,Excel,SQL",Python Cert,Project 19,resumes/candidate19.pdf,LinkedIn,2026-07-20
+621,1.0,Candidate 20,candidate20@mail.com,9000000020,B.Tech,College 1,1.0,"Machine Learning,Python,Pandas",Python Cert,Project 20,resumes/candidate20.pdf,LinkedIn,2026-07-20
+622,2.0,Candidate 21,candidate21@mail.com,9000000021,B.Tech,College 2,2.0,"Python,SQL,Pandas",Python Cert,Project 21,resumes/candidate21.pdf,LinkedIn,2026-07-20
+623,3.0,Candidate 22,candidate22@mail.com,9000000022,B.Tech,College 3,3.0,"Python,Excel,SQL",Python Cert,Project 22,resumes/candidate22.pdf,LinkedIn,2026-07-20
+624,4.0,Candidate 23,candidate23@mail.com,9000000023,B.Tech,College 4,4.0,"Java,Spring,SQL",Python Cert,Project 23,resumes/candidate23.pdf,LinkedIn,2026-07-20
+625,5.0,Candidate 24,candidate24@mail.com,9000000024,B.Tech,College 5,5.0,"HTML,CSS,JavaScript",Python Cert,Project 24,resumes/candidate24.pdf,LinkedIn,2026-07-20
+626,1.0,Candidate 25,candidate25@mail.com,9000000025,B.Tech,College 6,1.0,"React,JavaScript,HTML",Python Cert,Project 25,resumes/candidate25.pdf,LinkedIn,2026-07-20
+627,2.0,Candidate 26,candidate26@mail.com,9000000026,B.Tech,College 7,2.0,"Power BI,Excel,SQL",Python Cert,Project 26,resumes/candidate26.pdf,LinkedIn,2026-07-20
+628,3.0,Candidate 27,candidate27@mail.com,9000000027,B.Tech,College 8,3.0,"Machine Learning,Python,Pandas",Python Cert,Project 27,resumes/candidate27.pdf,LinkedIn,2026-07-20
+629,4.0,Candidate 28,candidate28@mail.com,9000000028,B.Tech,College 9,4.0,"Python,SQL,Pandas",Python Cert,Project 28,resumes/candidate28.pdf,LinkedIn,2026-07-20
+630,5.0,Candidate 29,candidate29@mail.com,9000000029,B.Tech,College 10,5.0,"Python,Excel,SQL",Python Cert,Project 29,resumes/candidate29.pdf,LinkedIn,2026-07-20
+631,1.0,Candidate 30,candidate30@mail.com,9000000030,B.Tech,College 11,1.0,"Java,Spring,SQL",Python Cert,Project 30,resumes/candidate30.pdf,LinkedIn,2026-07-20
+632,2.0,Candidate 31,candidate31@mail.com,9000000031,B.Tech,College 12,2.0,"HTML,CSS,JavaScript",Python Cert,Project 31,resumes/candidate31.pdf,LinkedIn,2026-07-20
+633,3.0,Candidate 32,candidate32@mail.com,9000000032,B.Tech,College 13,3.0,"React,JavaScript,HTML",Python Cert,Project 32,resumes/candidate32.pdf,LinkedIn,2026-07-20
+634,4.0,Candidate 33,candidate33@mail.com,9000000033,B.Tech,College 14,4.0,"Power BI,Excel,SQL",Python Cert,Project 33,resumes/candidate33.pdf,LinkedIn,2026-07-20
+635,5.0,Candidate 34,candidate34@mail.com,9000000034,B.Tech,College 15,5.0,"Machine Learning,Python,Pandas",Python Cert,Project 34,resumes/candidate34.pdf,LinkedIn,2026-07-20
+636,1.0,Candidate 35,candidate35@mail.com,9000000035,B.Tech,College 16,1.0,"Python,SQL,Pandas",Python Cert,Project 35,resumes/candidate35.pdf,LinkedIn,2026-07-20
+637,2.0,Candidate 36,candidate36@mail.com,9000000036,B.Tech,College 17,2.0,"Python,Excel,SQL",Python Cert,Project 36,resumes/candidate36.pdf,LinkedIn,2026-07-20
+638,3.0,Candidate 37,candidate37@mail.com,9000000037,B.Tech,College 18,3.0,"Java,Spring,SQL",Python Cert,Project 37,resumes/candidate37.pdf,LinkedIn,2026-07-20
+639,4.0,Candidate 38,candidate38@mail.com,9000000038,B.Tech,College 19,4.0,"HTML,CSS,JavaScript",Python Cert,Project 38,resumes/candidate38.pdf,LinkedIn,2026-07-20
+640,5.0,Candidate 39,candidate39@mail.com,9000000039,B.Tech,College 20,5.0,"React,JavaScript,HTML",Python Cert,Project 39,resumes/candidate39.pdf,LinkedIn,2026-07-20
+641,1.0,Candidate 40,candidate40@mail.com,9000000040,B.Tech,College 1,1.0,"Power BI,Excel,SQL",Python Cert,Project 40,resumes/candidate40.pdf,LinkedIn,2026-07-20
+642,2.0,Candidate 41,candidate41@mail.com,9000000041,B.Tech,College 2,2.0,"Machine Learning,Python,Pandas",Python Cert,Project 41,resumes/candidate41.pdf,LinkedIn,2026-07-20
+643,3.0,Candidate 42,candidate42@mail.com,9000000042,B.Tech,College 3,3.0,"Python,SQL,Pandas",Python Cert,Project 42,resumes/candidate42.pdf,LinkedIn,2026-07-20
+644,4.0,Candidate 43,candidate43@mail.com,9000000043,B.Tech,College 4,4.0,"Python,Excel,SQL",Python Cert,Project 43,resumes/candidate43.pdf,LinkedIn,2026-07-20
+645,5.0,Candidate 44,candidate44@mail.com,9000000044,B.Tech,College 5,5.0,"Java,Spring,SQL",Python Cert,Project 44,resumes/candidate44.pdf,LinkedIn,2026-07-20
+646,1.0,Candidate 45,candidate45@mail.com,9000000045,B.Tech,College 6,1.0,"HTML,CSS,JavaScript",Python Cert,Project 45,resumes/candidate45.pdf,LinkedIn,2026-07-20
+647,2.0,Candidate 46,candidate46@mail.com,9000000046,B.Tech,College 7,2.0,"React,JavaScript,HTML",Python Cert,Project 46,resumes/candidate46.pdf,LinkedIn,2026-07-20
+648,3.0,Candidate 47,candidate47@mail.com,9000000047,B.Tech,College 8,3.0,"Power BI,Excel,SQL",Python Cert,Project 47,resumes/candidate47.pdf,LinkedIn,2026-07-20
+649,4.0,Candidate 48,candidate48@mail.com,9000000048,B.Tech,College 9,4.0,"Machine Learning,Python,Pandas",Python Cert,Project 48,resumes/candidate48.pdf,LinkedIn,2026-07-20
+650,5.0,Candidate 49,candidate49@mail.com,9000000049,B.Tech,College 10,5.0,"Python,SQL,Pandas",Python Cert,Project 49,resumes/candidate49.pdf,LinkedIn,2026-07-20
+651,1.0,Candidate 50,candidate50@mail.com,9000000050,B.Tech,College 11,1.0,"Python,Excel,SQL",Python Cert,Project 50,resumes/candidate50.pdf,LinkedIn,2026-07-20
+652,2.0,Candidate 51,candidate51@mail.com,9000000051,B.Tech,College 12,2.0,"Java,Spring,SQL",Python Cert,Project 51,resumes/candidate51.pdf,LinkedIn,2026-07-20
+653,3.0,Candidate 52,candidate52@mail.com,9000000052,B.Tech,College 13,3.0,"HTML,CSS,JavaScript",Python Cert,Project 52,resumes/candidate52.pdf,LinkedIn,2026-07-20
+654,4.0,Candidate 53,candidate53@mail.com,9000000053,B.Tech,College 14,4.0,"React,JavaScript,HTML",Python Cert,Project 53,resumes/candidate53.pdf,LinkedIn,2026-07-20
+655,5.0,Candidate 54,candidate54@mail.com,9000000054,B.Tech,College 15,5.0,"Power BI,Excel,SQL",Python Cert,Project 54,resumes/candidate54.pdf,LinkedIn,2026-07-20
+656,1.0,Candidate 55,candidate55@mail.com,9000000055,B.Tech,College 16,1.0,"Machine Learning,Python,Pandas",Python Cert,Project 55,resumes/candidate55.pdf,LinkedIn,2026-07-20
+657,2.0,Candidate 56,candidate56@mail.com,9000000056,B.Tech,College 17,2.0,"Python,SQL,Pandas",Python Cert,Project 56,resumes/candidate56.pdf,LinkedIn,2026-07-20
+658,3.0,Candidate 57,candidate57@mail.com,9000000057,B.Tech,College 18,3.0,"Python,Excel,SQL",Python Cert,Project 57,resumes/candidate57.pdf,LinkedIn,2026-07-20
+659,4.0,Candidate 58,candidate58@mail.com,9000000058,B.Tech,College 19,4.0,"Java,Spring,SQL",Python Cert,Project 58,resumes/candidate58.pdf,LinkedIn,2026-07-20
+660,5.0,Candidate 59,candidate59@mail.com,9000000059,B.Tech,College 20,5.0,"HTML,CSS,JavaScript",Python Cert,Project 59,resumes/candidate59.pdf,LinkedIn,2026-07-20
+661,1.0,Candidate 60,candidate60@mail.com,9000000060,B.Tech,College 1,1.0,"React,JavaScript,HTML",Python Cert,Project 60,resumes/candidate60.pdf,LinkedIn,2026-07-20
+662,2.0,Candidate 61,candidate61@mail.com,9000000061,B.Tech,College 2,2.0,"Power BI,Excel,SQL",Python Cert,Project 61,resumes/candidate61.pdf,LinkedIn,2026-07-20
+663,3.0,Candidate 62,candidate62@mail.com,9000000062,B.Tech,College 3,3.0,"Machine Learning,Python,Pandas",Python Cert,Project 62,resumes/candidate62.pdf,LinkedIn,2026-07-20
+664,4.0,Candidate 63,candidate63@mail.com,9000000063,B.Tech,College 4,4.0,"Python,SQL,Pandas",Python Cert,Project 63,resumes/candidate63.pdf,LinkedIn,2026-07-20
+665,5.0,Candidate 64,candidate64@mail.com,9000000064,B.Tech,College 5,5.0,"Python,Excel,SQL",Python Cert,Project 64,resumes/candidate64.pdf,LinkedIn,2026-07-20
+666,1.0,Candidate 65,candidate65@mail.com,9000000065,B.Tech,College 6,1.0,"Java,Spring,SQL",Python Cert,Project 65,resumes/candidate65.pdf,LinkedIn,2026-07-20
+667,2.0,Candidate 66,candidate66@mail.com,9000000066,B.Tech,College 7,2.0,"HTML,CSS,JavaScript",Python Cert,Project 66,resumes/candidate66.pdf,LinkedIn,2026-07-20
+668,3.0,Candidate 67,candidate67@mail.com,9000000067,B.Tech,College 8,3.0,"React,JavaScript,HTML",Python Cert,Project 67,resumes/candidate67.pdf,LinkedIn,2026-07-20
+669,4.0,Candidate 68,candidate68@mail.com,9000000068,B.Tech,College 9,4.0,"Power BI,Excel,SQL",Python Cert,Project 68,resumes/candidate68.pdf,LinkedIn,2026-07-20
+670,5.0,Candidate 69,candidate69@mail.com,9000000069,B.Tech,College 10,5.0,"Machine Learning,Python,Pandas",Python Cert,Project 69,resumes/candidate69.pdf,LinkedIn,2026-07-20
+671,1.0,Candidate 70,candidate70@mail.com,9000000070,B.Tech,College 11,1.0,"Python,SQL,Pandas",Python Cert,Project 70,resumes/candidate70.pdf,LinkedIn,2026-07-20
+672,2.0,Candidate 71,candidate71@mail.com,9000000071,B.Tech,College 12,2.0,"Python,Excel,SQL",Python Cert,Project 71,resumes/candidate71.pdf,LinkedIn,2026-07-20
+673,3.0,Candidate 72,candidate72@mail.com,9000000072,B.Tech,College 13,3.0,"Java,Spring,SQL",Python Cert,Project 72,resumes/candidate72.pdf,LinkedIn,2026-07-20
+674,4.0,Candidate 73,candidate73@mail.com,9000000073,B.Tech,College 14,4.0,"HTML,CSS,JavaScript",Python Cert,Project 73,resumes/candidate73.pdf,LinkedIn,2026-07-20
+675,5.0,Candidate 74,candidate74@mail.com,9000000074,B.Tech,College 15,5.0,"React,JavaScript,HTML",Python Cert,Project 74,resumes/candidate74.pdf,LinkedIn,2026-07-20
+676,1.0,Candidate 75,candidate75@mail.com,9000000075,B.Tech,College 16,1.0,"Power BI,Excel,SQL",Python Cert,Project 75,resumes/candidate75.pdf,LinkedIn,2026-07-20
+677,2.0,Candidate 76,candidate76@mail.com,9000000076,B.Tech,College 17,2.0,"Machine Learning,Python,Pandas",Python Cert,Project 76,resumes/candidate76.pdf,LinkedIn,2026-07-20
+678,3.0,Candidate 77,candidate77@mail.com,9000000077,B.Tech,College 18,3.0,"Python,SQL,Pandas",Python Cert,Project 77,resumes/candidate77.pdf,LinkedIn,2026-07-20
+679,4.0,Candidate 78,candidate78@mail.com,9000000078,B.Tech,College 19,4.0,"Python,Excel,SQL",Python Cert,Project 78,resumes/candidate78.pdf,LinkedIn,2026-07-20
+680,5.0,Candidate 79,candidate79@mail.com,9000000079,B.Tech,College 20,5.0,"Java,Spring,SQL",Python Cert,Project 79,resumes/candidate79.pdf,LinkedIn,2026-07-20
+681,1.0,Candidate 80,candidate80@mail.com,9000000080,B.Tech,College 1,1.0,"HTML,CSS,JavaScript",Python Cert,Project 80,resumes/candidate80.pdf,LinkedIn,2026-07-20
+682,2.0,Candidate 81,candidate81@mail.com,9000000081,B.Tech,College 2,2.0,"React,JavaScript,HTML",Python Cert,Project 81,resumes/candidate81.pdf,LinkedIn,2026-07-20
+683,3.0,Candidate 82,candidate82@mail.com,9000000082,B.Tech,College 3,3.0,"Power BI,Excel,SQL",Python Cert,Project 82,resumes/candidate82.pdf,LinkedIn,2026-07-20
+684,4.0,Candidate 83,candidate83@mail.com,9000000083,B.Tech,College 4,4.0,"Machine Learning,Python,Pandas",Python Cert,Project 83,resumes/candidate83.pdf,LinkedIn,2026-07-20
+685,5.0,Candidate 84,candidate84@mail.com,9000000084,B.Tech,College 5,5.0,"Python,SQL,Pandas",Python Cert,Project 84,resumes/candidate84.pdf,LinkedIn,2026-07-20
+686,1.0,Candidate 85,candidate85@mail.com,9000000085,B.Tech,College 6,1.0,"Python,Excel,SQL",Python Cert,Project 85,resumes/candidate85.pdf,LinkedIn,2026-07-20
+687,2.0,Candidate 86,candidate86@mail.com,9000000086,B.Tech,College 7,2.0,"Java,Spring,SQL",Python Cert,Project 86,resumes/candidate86.pdf,LinkedIn,2026-07-20
+688,3.0,Candidate 87,candidate87@mail.com,9000000087,B.Tech,College 8,3.0,"HTML,CSS,JavaScript",Python Cert,Project 87,resumes/candidate87.pdf,LinkedIn,2026-07-20
+689,4.0,Candidate 88,candidate88@mail.com,9000000088,B.Tech,College 9,4.0,"React,JavaScript,HTML",Python Cert,Project 88,resumes/candidate88.pdf,LinkedIn,2026-07-20
+690,5.0,Candidate 89,candidate89@mail.com,9000000089,B.Tech,College 10,5.0,"Power BI,Excel,SQL",Python Cert,Project 89,resumes/candidate89.pdf,LinkedIn,2026-07-20
+691,1.0,Candidate 90,candidate90@mail.com,9000000090,B.Tech,College 11,1.0,"Machine Learning,Python,Pandas",Python Cert,Project 90,resumes/candidate90.pdf,LinkedIn,2026-07-20
+692,2.0,Candidate 91,candidate91@mail.com,9000000091,B.Tech,College 12,2.0,"Python,SQL,Pandas",Python Cert,Project 91,resumes/candidate91.pdf,LinkedIn,2026-07-20
+693,3.0,Candidate 92,candidate92@mail.com,9000000092,B.Tech,College 13,3.0,"Python,Excel,SQL",Python Cert,Project 92,resumes/candidate92.pdf,LinkedIn,2026-07-20
+694,4.0,Candidate 93,candidate93@mail.com,9000000093,B.Tech,College 14,4.0,"Java,Spring,SQL",Python Cert,Project 93,resumes/candidate93.pdf,LinkedIn,2026-07-20
+695,5.0,Candidate 94,candidate94@mail.com,9000000094,B.Tech,College 15,5.0,"HTML,CSS,JavaScript",Python Cert,Project 94,resumes/candidate94.pdf,LinkedIn,2026-07-20
+696,1.0,Candidate 95,candidate95@mail.com,9000000095,B.Tech,College 16,1.0,"React,JavaScript,HTML",Python Cert,Project 95,resumes/candidate95.pdf,LinkedIn,2026-07-20
+697,2.0,Candidate 96,candidate96@mail.com,9000000096,B.Tech,College 17,2.0,"Power BI,Excel,SQL",Python Cert,Project 96,resumes/candidate96.pdf,LinkedIn,2026-07-20
+698,3.0,Candidate 97,candidate97@mail.com,9000000097,B.Tech,College 18,3.0,"Machine Learning,Python,Pandas",Python Cert,Project 97,resumes/candidate97.pdf,LinkedIn,2026-07-20
+699,4.0,Candidate 98,candidate98@mail.com,9000000098,B.Tech,College 19,4.0,"Python,SQL,Pandas",Python Cert,Project 98,resumes/candidate98.pdf,LinkedIn,2026-07-20
+700,5.0,Candidate 99,candidate99@mail.com,9000000099,B.Tech,College 20,5.0,"Python,Excel,SQL",Python Cert,Project 99,resumes/candidate99.pdf,LinkedIn,2026-07-20
+701,1.0,Candidate 100,candidate100@mail.com,9000000100,B.Tech,College 1,1.0,"Java,Spring,SQL",Python Cert,Project 100,resumes/candidate100.pdf,LinkedIn,2026-07-20
+702,2.0,Candidate 101,candidate101@mail.com,9000000101,B.Tech,College 2,2.0,"HTML,CSS,JavaScript",Python Cert,Project 101,resumes/candidate101.pdf,LinkedIn,2026-07-20
+703,3.0,Candidate 102,candidate102@mail.com,9000000102,B.Tech,College 3,3.0,"React,JavaScript,HTML",Python Cert,Project 102,resumes/candidate102.pdf,LinkedIn,2026-07-20
+704,4.0,Candidate 103,candidate103@mail.com,9000000103,B.Tech,College 4,4.0,"Power BI,Excel,SQL",Python Cert,Project 103,resumes/candidate103.pdf,LinkedIn,2026-07-20
+705,5.0,Candidate 104,candidate104@mail.com,9000000104,B.Tech,College 5,5.0,"Machine Learning,Python,Pandas",Python Cert,Project 104,resumes/candidate104.pdf,LinkedIn,2026-07-20
+706,1.0,Candidate 105,candidate105@mail.com,9000000105,B.Tech,College 6,1.0,"Python,SQL,Pandas",Python Cert,Project 105,resumes/candidate105.pdf,LinkedIn,2026-07-20
+707,2.0,Candidate 106,candidate106@mail.com,9000000106,B.Tech,College 7,2.0,"Python,Excel,SQL",Python Cert,Project 106,resumes/candidate106.pdf,LinkedIn,2026-07-20
+708,3.0,Candidate 107,candidate107@mail.com,9000000107,B.Tech,College 8,3.0,"Java,Spring,SQL",Python Cert,Project 107,resumes/candidate107.pdf,LinkedIn,2026-07-20
+709,4.0,Candidate 108,candidate108@mail.com,9000000108,B.Tech,College 9,4.0,"HTML,CSS,JavaScript",Python Cert,Project 108,resumes/candidate108.pdf,LinkedIn,2026-07-20
+710,5.0,Candidate 109,candidate109@mail.com,9000000109,B.Tech,College 10,5.0,"React,JavaScript,HTML",Python Cert,Project 109,resumes/candidate109.pdf,LinkedIn,2026-07-20
+711,1.0,Candidate 110,candidate110@mail.com,9000000110,B.Tech,College 11,1.0,"Power BI,Excel,SQL",Python Cert,Project 110,resumes/candidate110.pdf,LinkedIn,2026-07-20
+712,2.0,Candidate 111,candidate111@mail.com,9000000111,B.Tech,College 12,2.0,"Machine Learning,Python,Pandas",Python Cert,Project 111,resumes/candidate111.pdf,LinkedIn,2026-07-20
+713,3.0,Candidate 112,candidate112@mail.com,9000000112,B.Tech,College 13,3.0,"Python,SQL,Pandas",Python Cert,Project 112,resumes/candidate112.pdf,LinkedIn,2026-07-20
+714,4.0,Candidate 113,candidate113@mail.com,9000000113,B.Tech,College 14,4.0,"Python,Excel,SQL",Python Cert,Project 113,resumes/candidate113.pdf,LinkedIn,2026-07-20
+715,5.0,Candidate 114,candidate114@mail.com,9000000114,B.Tech,College 15,5.0,"Java,Spring,SQL",Python Cert,Project 114,resumes/candidate114.pdf,LinkedIn,2026-07-20
+716,1.0,Candidate 115,candidate115@mail.com,9000000115,B.Tech,College 16,1.0,"HTML,CSS,JavaScript",Python Cert,Project 115,resumes/candidate115.pdf,LinkedIn,2026-07-20
+717,2.0,Candidate 116,candidate116@mail.com,9000000116,B.Tech,College 17,2.0,"React,JavaScript,HTML",Python Cert,Project 116,resumes/candidate116.pdf,LinkedIn,2026-07-20
+718,3.0,Candidate 117,candidate117@mail.com,9000000117,B.Tech,College 18,3.0,"Power BI,Excel,SQL",Python Cert,Project 117,resumes/candidate117.pdf,LinkedIn,2026-07-20
+719,4.0,Candidate 118,candidate118@mail.com,9000000118,B.Tech,College 19,4.0,"Machine Learning,Python,Pandas",Python Cert,Project 118,resumes/candidate118.pdf,LinkedIn,2026-07-20
+720,5.0,Candidate 119,candidate119@mail.com,9000000119,B.Tech,College 20,5.0,"Python,SQL,Pandas",Python Cert,Project 119,resumes/candidate119.pdf,LinkedIn,2026-07-20
+721,1.0,Candidate 120,candidate120@mail.com,9000000120,B.Tech,College 1,1.0,"Python,Excel,SQL",Python Cert,Project 120,resumes/candidate120.pdf,LinkedIn,2026-07-20
+722,2.0,Candidate 121,candidate121@mail.com,9000000121,B.Tech,College 2,2.0,"Java,Spring,SQL",Python Cert,Project 121,resumes/candidate121.pdf,LinkedIn,2026-07-20
+723,3.0,Candidate 122,candidate122@mail.com,9000000122,B.Tech,College 3,3.0,"HTML,CSS,JavaScript",Python Cert,Project 122,resumes/candidate122.pdf,LinkedIn,2026-07-20
+724,4.0,Candidate 123,candidate123@mail.com,9000000123,B.Tech,College 4,4.0,"React,JavaScript,HTML",Python Cert,Project 123,resumes/candidate123.pdf,LinkedIn,2026-07-20
+725,5.0,Candidate 124,candidate124@mail.com,9000000124,B.Tech,College 5,5.0,"Power BI,Excel,SQL",Python Cert,Project 124,resumes/candidate124.pdf,LinkedIn,2026-07-20
+726,1.0,Candidate 125,candidate125@mail.com,9000000125,B.Tech,College 6,1.0,"Machine Learning,Python,Pandas",Python Cert,Project 125,resumes/candidate125.pdf,LinkedIn,2026-07-20
+727,2.0,Candidate 126,candidate126@mail.com,9000000126,B.Tech,College 7,2.0,"Python,SQL,Pandas",Python Cert,Project 126,resumes/candidate126.pdf,LinkedIn,2026-07-20
+728,3.0,Candidate 127,candidate127@mail.com,9000000127,B.Tech,College 8,3.0,"Python,Excel,SQL",Python Cert,Project 127,resumes/candidate127.pdf,LinkedIn,2026-07-20
+729,4.0,Candidate 128,candidate128@mail.com,9000000128,B.Tech,College 9,4.0,"Java,Spring,SQL",Python Cert,Project 128,resumes/candidate128.pdf,LinkedIn,2026-07-20
+730,5.0,Candidate 129,candidate129@mail.com,9000000129,B.Tech,College 10,5.0,"HTML,CSS,JavaScript",Python Cert,Project 129,resumes/candidate129.pdf,LinkedIn,2026-07-20
+731,1.0,Candidate 130,candidate130@mail.com,9000000130,B.Tech,College 11,1.0,"React,JavaScript,HTML",Python Cert,Project 130,resumes/candidate130.pdf,LinkedIn,2026-07-20
+732,2.0,Candidate 131,candidate131@mail.com,9000000131,B.Tech,College 12,2.0,"Power BI,Excel,SQL",Python Cert,Project 131,resumes/candidate131.pdf,LinkedIn,2026-07-20
+733,3.0,Candidate 132,candidate132@mail.com,9000000132,B.Tech,College 13,3.0,"Machine Learning,Python,Pandas",Python Cert,Project 132,resumes/candidate132.pdf,LinkedIn,2026-07-20
+734,4.0,Candidate 133,candidate133@mail.com,9000000133,B.Tech,College 14,4.0,"Python,SQL,Pandas",Python Cert,Project 133,resumes/candidate133.pdf,LinkedIn,2026-07-20
+735,5.0,Candidate 134,candidate134@mail.com,9000000134,B.Tech,College 15,5.0,"Python,Excel,SQL",Python Cert,Project 134,resumes/candidate134.pdf,LinkedIn,2026-07-20
+736,1.0,Candidate 135,candidate135@mail.com,9000000135,B.Tech,College 16,1.0,"Java,Spring,SQL",Python Cert,Project 135,resumes/candidate135.pdf,LinkedIn,2026-07-20
+737,2.0,Candidate 136,candidate136@mail.com,9000000136,B.Tech,College 17,2.0,"HTML,CSS,JavaScript",Python Cert,Project 136,resumes/candidate136.pdf,LinkedIn,2026-07-20
+738,3.0,Candidate 137,candidate137@mail.com,9000000137,B.Tech,College 18,3.0,"React,JavaScript,HTML",Python Cert,Project 137,resumes/candidate137.pdf,LinkedIn,2026-07-20
+739,4.0,Candidate 138,candidate138@mail.com,9000000138,B.Tech,College 19,4.0,"Power BI,Excel,SQL",Python Cert,Project 138,resumes/candidate138.pdf,LinkedIn,2026-07-20
+740,5.0,Candidate 139,candidate139@mail.com,9000000139,B.Tech,College 20,5.0,"Machine Learning,Python,Pandas",Python Cert,Project 139,resumes/candidate139.pdf,LinkedIn,2026-07-20
+741,1.0,Candidate 140,candidate140@mail.com,9000000140,B.Tech,College 1,1.0,"Python,SQL,Pandas",Python Cert,Project 140,resumes/candidate140.pdf,LinkedIn,2026-07-20
+742,2.0,Candidate 141,candidate141@mail.com,9000000141,B.Tech,College 2,2.0,"Python,Excel,SQL",Python Cert,Project 141,resumes/candidate141.pdf,LinkedIn,2026-07-20
+743,3.0,Candidate 142,candidate142@mail.com,9000000142,B.Tech,College 3,3.0,"Java,Spring,SQL",Python Cert,Project 142,resumes/candidate142.pdf,LinkedIn,2026-07-20
+744,4.0,Candidate 143,candidate143@mail.com,9000000143,B.Tech,College 4,4.0,"HTML,CSS,JavaScript",Python Cert,Project 143,resumes/candidate143.pdf,LinkedIn,2026-07-20
+745,5.0,Candidate 144,candidate144@mail.com,9000000144,B.Tech,College 5,5.0,"React,JavaScript,HTML",Python Cert,Project 144,resumes/candidate144.pdf,LinkedIn,2026-07-20
+746,1.0,Candidate 145,candidate145@mail.com,9000000145,B.Tech,College 6,1.0,"Power BI,Excel,SQL",Python Cert,Project 145,resumes/candidate145.pdf,LinkedIn,2026-07-20
+747,2.0,Candidate 146,candidate146@mail.com,9000000146,B.Tech,College 7,2.0,"Machine Learning,Python,Pandas",Python Cert,Project 146,resumes/candidate146.pdf,LinkedIn,2026-07-20
+748,3.0,Candidate 147,candidate147@mail.com,9000000147,B.Tech,College 8,3.0,"Python,SQL,Pandas",Python Cert,Project 147,resumes/candidate147.pdf,LinkedIn,2026-07-20
+749,4.0,Candidate 148,candidate148@mail.com,9000000148,B.Tech,College 9,4.0,"Python,Excel,SQL",Python Cert,Project 148,resumes/candidate148.pdf,LinkedIn,2026-07-20
+750,5.0,Candidate 149,candidate149@mail.com,9000000149,B.Tech,College 10,5.0,"Java,Spring,SQL",Python Cert,Project 149,resumes/candidate149.pdf,LinkedIn,2026-07-20
+751,1.0,Candidate 150,candidate150@mail.com,9000000150,B.Tech,College 11,1.0,"HTML,CSS,JavaScript",Python Cert,Project 150,resumes/candidate150.pdf,LinkedIn,2026-07-20
+752,2.0,Candidate 151,candidate151@mail.com,9000000151,B.Tech,College 12,2.0,"React,JavaScript,HTML",Python Cert,Project 151,resumes/candidate151.pdf,LinkedIn,2026-07-20
+753,3.0,Candidate 152,candidate152@mail.com,9000000152,B.Tech,College 13,3.0,"Power BI,Excel,SQL",Python Cert,Project 152,resumes/candidate152.pdf,LinkedIn,2026-07-20
+754,4.0,Candidate 153,candidate153@mail.com,9000000153,B.Tech,College 14,4.0,"Machine Learning,Python,Pandas",Python Cert,Project 153,resumes/candidate153.pdf,LinkedIn,2026-07-20
+755,5.0,Candidate 154,candidate154@mail.com,9000000154,B.Tech,College 15,5.0,"Python,SQL,Pandas",Python Cert,Project 154,resumes/candidate154.pdf,LinkedIn,2026-07-20
+756,1.0,Candidate 155,candidate155@mail.com,9000000155,B.Tech,College 16,1.0,"Python,Excel,SQL",Python Cert,Project 155,resumes/candidate155.pdf,LinkedIn,2026-07-20
+757,2.0,Candidate 156,candidate156@mail.com,9000000156,B.Tech,College 17,2.0,"Java,Spring,SQL",Python Cert,Project 156,resumes/candidate156.pdf,LinkedIn,2026-07-20
+758,3.0,Candidate 157,candidate157@mail.com,9000000157,B.Tech,College 18,3.0,"HTML,CSS,JavaScript",Python Cert,Project 157,resumes/candidate157.pdf,LinkedIn,2026-07-20
+759,4.0,Candidate 158,candidate158@mail.com,9000000158,B.Tech,College 19,4.0,"React,JavaScript,HTML",Python Cert,Project 158,resumes/candidate158.pdf,LinkedIn,2026-07-20
+760,5.0,Candidate 159,candidate159@mail.com,9000000159,B.Tech,College 20,5.0,"Power BI,Excel,SQL",Python Cert,Project 159,resumes/candidate159.pdf,LinkedIn,2026-07-20
+761,1.0,Candidate 160,candidate160@mail.com,9000000160,B.Tech,College 1,1.0,"Machine Learning,Python,Pandas",Python Cert,Project 160,resumes/candidate160.pdf,LinkedIn,2026-07-20
+762,2.0,Candidate 161,candidate161@mail.com,9000000161,B.Tech,College 2,2.0,"Python,SQL,Pandas",Python Cert,Project 161,resumes/candidate161.pdf,LinkedIn,2026-07-20
+763,3.0,Candidate 162,candidate162@mail.com,9000000162,B.Tech,College 3,3.0,"Python,Excel,SQL",Python Cert,Project 162,resumes/candidate162.pdf,LinkedIn,2026-07-20
+764,4.0,Candidate 163,candidate163@mail.com,9000000163,B.Tech,College 4,4.0,"Java,Spring,SQL",Python Cert,Project 163,resumes/candidate163.pdf,LinkedIn,2026-07-20
+765,5.0,Candidate 164,candidate164@mail.com,9000000164,B.Tech,College 5,5.0,"HTML,CSS,JavaScript",Python Cert,Project 164,resumes/candidate164.pdf,LinkedIn,2026-07-20
+766,1.0,Candidate 165,candidate165@mail.com,9000000165,B.Tech,College 6,1.0,"React,JavaScript,HTML",Python Cert,Project 165,resumes/candidate165.pdf,LinkedIn,2026-07-20
+767,2.0,Candidate 166,candidate166@mail.com,9000000166,B.Tech,College 7,2.0,"Power BI,Excel,SQL",Python Cert,Project 166,resumes/candidate166.pdf,LinkedIn,2026-07-20
+768,3.0,Candidate 167,candidate167@mail.com,9000000167,B.Tech,College 8,3.0,"Machine Learning,Python,Pandas",Python Cert,Project 167,resumes/candidate167.pdf,LinkedIn,2026-07-20
+769,4.0,Candidate 168,candidate168@mail.com,9000000168,B.Tech,College 9,4.0,"Python,SQL,Pandas",Python Cert,Project 168,resumes/candidate168.pdf,LinkedIn,2026-07-20
+770,5.0,Candidate 169,candidate169@mail.com,9000000169,B.Tech,College 10,5.0,"Python,Excel,SQL",Python Cert,Project 169,resumes/candidate169.pdf,LinkedIn,2026-07-20
+771,1.0,Candidate 170,candidate170@mail.com,9000000170,B.Tech,College 11,1.0,"Java,Spring,SQL",Python Cert,Project 170,resumes/candidate170.pdf,LinkedIn,2026-07-20
+772,2.0,Candidate 171,candidate171@mail.com,9000000171,B.Tech,College 12,2.0,"HTML,CSS,JavaScript",Python Cert,Project 171,resumes/candidate171.pdf,LinkedIn,2026-07-20
+773,3.0,Candidate 172,candidate172@mail.com,9000000172,B.Tech,College 13,3.0,"React,JavaScript,HTML",Python Cert,Project 172,resumes/candidate172.pdf,LinkedIn,2026-07-20
+774,4.0,Candidate 173,candidate173@mail.com,9000000173,B.Tech,College 14,4.0,"Power BI,Excel,SQL",Python Cert,Project 173,resumes/candidate173.pdf,LinkedIn,2026-07-20
+775,5.0,Candidate 174,candidate174@mail.com,9000000174,B.Tech,College 15,5.0,"Machine Learning,Python,Pandas",Python Cert,Project 174,resumes/candidate174.pdf,LinkedIn,2026-07-20
+776,1.0,Candidate 175,candidate175@mail.com,9000000175,B.Tech,College 16,1.0,"Python,SQL,Pandas",Python Cert,Project 175,resumes/candidate175.pdf,LinkedIn,2026-07-20
+777,2.0,Candidate 176,candidate176@mail.com,9000000176,B.Tech,College 17,2.0,"Python,Excel,SQL",Python Cert,Project 176,resumes/candidate176.pdf,LinkedIn,2026-07-20
+778,3.0,Candidate 177,candidate177@mail.com,9000000177,B.Tech,College 18,3.0,"Java,Spring,SQL",Python Cert,Project 177,resumes/candidate177.pdf,LinkedIn,2026-07-20
+779,4.0,Candidate 178,candidate178@mail.com,9000000178,B.Tech,College 19,4.0,"HTML,CSS,JavaScript",Python Cert,Project 178,resumes/candidate178.pdf,LinkedIn,2026-07-20
+780,5.0,Candidate 179,candidate179@mail.com,9000000179,B.Tech,College 20,5.0,"React,JavaScript,HTML",Python Cert,Project 179,resumes/candidate179.pdf,LinkedIn,2026-07-20
+781,1.0,Candidate 180,candidate180@mail.com,9000000180,B.Tech,College 1,1.0,"Power BI,Excel,SQL",Python Cert,Project 180,resumes/candidate180.pdf,LinkedIn,2026-07-20
+782,2.0,Candidate 181,candidate181@mail.com,9000000181,B.Tech,College 2,2.0,"Machine Learning,Python,Pandas",Python Cert,Project 181,resumes/candidate181.pdf,LinkedIn,2026-07-20
+783,3.0,Candidate 182,candidate182@mail.com,9000000182,B.Tech,College 3,3.0,"Python,SQL,Pandas",Python Cert,Project 182,resumes/candidate182.pdf,LinkedIn,2026-07-20
+784,4.0,Candidate 183,candidate183@mail.com,9000000183,B.Tech,College 4,4.0,"Python,Excel,SQL",Python Cert,Project 183,resumes/candidate183.pdf,LinkedIn,2026-07-20
+785,5.0,Candidate 184,candidate184@mail.com,9000000184,B.Tech,College 5,5.0,"Java,Spring,SQL",Python Cert,Project 184,resumes/candidate184.pdf,LinkedIn,2026-07-20
+786,1.0,Candidate 185,candidate185@mail.com,9000000185,B.Tech,College 6,1.0,"HTML,CSS,JavaScript",Python Cert,Project 185,resumes/candidate185.pdf,LinkedIn,2026-07-20
+787,2.0,Candidate 186,candidate186@mail.com,9000000186,B.Tech,College 7,2.0,"React,JavaScript,HTML",Python Cert,Project 186,resumes/candidate186.pdf,LinkedIn,2026-07-20
+788,3.0,Candidate 187,candidate187@mail.com,9000000187,B.Tech,College 8,3.0,"Power BI,Excel,SQL",Python Cert,Project 187,resumes/candidate187.pdf,LinkedIn,2026-07-20
+789,4.0,Candidate 188,candidate188@mail.com,9000000188,B.Tech,College 9,4.0,"Machine Learning,Python,Pandas",Python Cert,Project 188,resumes/candidate188.pdf,LinkedIn,2026-07-20
+790,5.0,Candidate 189,candidate189@mail.com,9000000189,B.Tech,College 10,5.0,"Python,SQL,Pandas",Python Cert,Project 189,resumes/candidate189.pdf,LinkedIn,2026-07-20
+791,1.0,Candidate 190,candidate190@mail.com,9000000190,B.Tech,College 11,1.0,"Python,Excel,SQL",Python Cert,Project 190,resumes/candidate190.pdf,LinkedIn,2026-07-20
+792,2.0,Candidate 191,candidate191@mail.com,9000000191,B.Tech,College 12,2.0,"Java,Spring,SQL",Python Cert,Project 191,resumes/candidate191.pdf,LinkedIn,2026-07-20
+793,3.0,Candidate 192,candidate192@mail.com,9000000192,B.Tech,College 13,3.0,"HTML,CSS,JavaScript",Python Cert,Project 192,resumes/candidate192.pdf,LinkedIn,2026-07-20
+794,4.0,Candidate 193,candidate193@mail.com,9000000193,B.Tech,College 14,4.0,"React,JavaScript,HTML",Python Cert,Project 193,resumes/candidate193.pdf,LinkedIn,2026-07-20
+795,5.0,Candidate 194,candidate194@mail.com,9000000194,B.Tech,College 15,5.0,"Power BI,Excel,SQL",Python Cert,Project 194,resumes/candidate194.pdf,LinkedIn,2026-07-20
+796,1.0,Candidate 195,candidate195@mail.com,9000000195,B.Tech,College 16,1.0,"Machine Learning,Python,Pandas",Python Cert,Project 195,resumes/candidate195.pdf,LinkedIn,2026-07-20
+797,2.0,Candidate 196,candidate196@mail.com,9000000196,B.Tech,College 17,2.0,"Python,SQL,Pandas",Python Cert,Project 196,resumes/candidate196.pdf,LinkedIn,2026-07-20
+798,3.0,Candidate 197,candidate197@mail.com,9000000197,B.Tech,College 18,3.0,"Python,Excel,SQL",Python Cert,Project 197,resumes/candidate197.pdf,LinkedIn,2026-07-20
+799,4.0,Candidate 198,candidate198@mail.com,9000000198,B.Tech,College 19,4.0,"Java,Spring,SQL",Python Cert,Project 198,resumes/candidate198.pdf,LinkedIn,2026-07-20
+800,5.0,Candidate 199,candidate199@mail.com,9000000199,B.Tech,College 20,5.0,"HTML,CSS,JavaScript",Python Cert,Project 199,resumes/candidate199.pdf,LinkedIn,2026-07-20
+801,1.0,Candidate 200,candidate200@mail.com,9000000200,B.Tech,College 1,1.0,"React,JavaScript,HTML",Python Cert,Project 200,resumes/candidate200.pdf,LinkedIn,2026-07-20
+802,2.0,Candidate 201,candidate201@mail.com,9000000201,B.Tech,College 2,2.0,"Power BI,Excel,SQL",Python Cert,Project 201,resumes/candidate201.pdf,LinkedIn,2026-07-20
+803,3.0,Candidate 202,candidate202@mail.com,9000000202,B.Tech,College 3,3.0,"Machine Learning,Python,Pandas",Python Cert,Project 202,resumes/candidate202.pdf,LinkedIn,2026-07-20
+804,4.0,Candidate 203,candidate203@mail.com,9000000203,B.Tech,College 4,4.0,"Python,SQL,Pandas",Python Cert,Project 203,resumes/candidate203.pdf,LinkedIn,2026-07-20
+805,5.0,Candidate 204,candidate204@mail.com,9000000204,B.Tech,College 5,5.0,"Python,Excel,SQL",Python Cert,Project 204,resumes/candidate204.pdf,LinkedIn,2026-07-20
+806,1.0,Candidate 205,candidate205@mail.com,9000000205,B.Tech,College 6,1.0,"Java,Spring,SQL",Python Cert,Project 205,resumes/candidate205.pdf,LinkedIn,2026-07-20
+807,2.0,Candidate 206,candidate206@mail.com,9000000206,B.Tech,College 7,2.0,"HTML,CSS,JavaScript",Python Cert,Project 206,resumes/candidate206.pdf,LinkedIn,2026-07-20
+808,3.0,Candidate 207,candidate207@mail.com,9000000207,B.Tech,College 8,3.0,"React,JavaScript,HTML",Python Cert,Project 207,resumes/candidate207.pdf,LinkedIn,2026-07-20
+809,4.0,Candidate 208,candidate208@mail.com,9000000208,B.Tech,College 9,4.0,"Power BI,Excel,SQL",Python Cert,Project 208,resumes/candidate208.pdf,LinkedIn,2026-07-20
+810,5.0,Candidate 209,candidate209@mail.com,9000000209,B.Tech,College 10,5.0,"Machine Learning,Python,Pandas",Python Cert,Project 209,resumes/candidate209.pdf,LinkedIn,2026-07-20
+811,1.0,Candidate 210,candidate210@mail.com,9000000210,B.Tech,College 11,1.0,"Python,SQL,Pandas",Python Cert,Project 210,resumes/candidate210.pdf,LinkedIn,2026-07-20
+812,2.0,Candidate 211,candidate211@mail.com,9000000211,B.Tech,College 12,2.0,"Python,Excel,SQL",Python Cert,Project 211,resumes/candidate211.pdf,LinkedIn,2026-07-20
+813,3.0,Candidate 212,candidate212@mail.com,9000000212,B.Tech,College 13,3.0,"Java,Spring,SQL",Python Cert,Project 212,resumes/candidate212.pdf,LinkedIn,2026-07-20
+814,4.0,Candidate 213,candidate213@mail.com,9000000213,B.Tech,College 14,4.0,"HTML,CSS,JavaScript",Python Cert,Project 213,resumes/candidate213.pdf,LinkedIn,2026-07-20
+815,5.0,Candidate 214,candidate214@mail.com,9000000214,B.Tech,College 15,5.0,"React,JavaScript,HTML",Python Cert,Project 214,resumes/candidate214.pdf,LinkedIn,2026-07-20
+816,1.0,Candidate 215,candidate215@mail.com,9000000215,B.Tech,College 16,1.0,"Power BI,Excel,SQL",Python Cert,Project 215,resumes/candidate215.pdf,LinkedIn,2026-07-20
+817,2.0,Candidate 216,candidate216@mail.com,9000000216,B.Tech,College 17,2.0,"Machine Learning,Python,Pandas",Python Cert,Project 216,resumes/candidate216.pdf,LinkedIn,2026-07-20
+818,3.0,Candidate 217,candidate217@mail.com,9000000217,B.Tech,College 18,3.0,"Python,SQL,Pandas",Python Cert,Project 217,resumes/candidate217.pdf,LinkedIn,2026-07-20
+819,4.0,Candidate 218,candidate218@mail.com,9000000218,B.Tech,College 19,4.0,"Python,Excel,SQL",Python Cert,Project 218,resumes/candidate218.pdf,LinkedIn,2026-07-20
+820,5.0,Candidate 219,candidate219@mail.com,9000000219,B.Tech,College 20,5.0,"Java,Spring,SQL",Python Cert,Project 219,resumes/candidate219.pdf,LinkedIn,2026-07-20
+821,1.0,Candidate 220,candidate220@mail.com,9000000220,B.Tech,College 1,1.0,"HTML,CSS,JavaScript",Python Cert,Project 220,resumes/candidate220.pdf,LinkedIn,2026-07-20
+822,2.0,Candidate 221,candidate221@mail.com,9000000221,B.Tech,College 2,2.0,"React,JavaScript,HTML",Python Cert,Project 221,resumes/candidate221.pdf,LinkedIn,2026-07-20
+823,3.0,Candidate 222,candidate222@mail.com,9000000222,B.Tech,College 3,3.0,"Power BI,Excel,SQL",Python Cert,Project 222,resumes/candidate222.pdf,LinkedIn,2026-07-20
+824,4.0,Candidate 223,candidate223@mail.com,9000000223,B.Tech,College 4,4.0,"Machine Learning,Python,Pandas",Python Cert,Project 223,resumes/candidate223.pdf,LinkedIn,2026-07-20
+825,5.0,Candidate 224,candidate224@mail.com,9000000224,B.Tech,College 5,5.0,"Python,SQL,Pandas",Python Cert,Project 224,resumes/candidate224.pdf,LinkedIn,2026-07-20
+826,1.0,Candidate 225,candidate225@mail.com,9000000225,B.Tech,College 6,1.0,"Python,Excel,SQL",Python Cert,Project 225,resumes/candidate225.pdf,LinkedIn,2026-07-20
+827,2.0,Candidate 226,candidate226@mail.com,9000000226,B.Tech,College 7,2.0,"Java,Spring,SQL",Python Cert,Project 226,resumes/candidate226.pdf,LinkedIn,2026-07-20
+828,3.0,Candidate 227,candidate227@mail.com,9000000227,B.Tech,College 8,3.0,"HTML,CSS,JavaScript",Python Cert,Project 227,resumes/candidate227.pdf,LinkedIn,2026-07-20
+829,4.0,Candidate 228,candidate228@mail.com,9000000228,B.Tech,College 9,4.0,"React,JavaScript,HTML",Python Cert,Project 228,resumes/candidate228.pdf,LinkedIn,2026-07-20
+830,5.0,Candidate 229,candidate229@mail.com,9000000229,B.Tech,College 10,5.0,"Power BI,Excel,SQL",Python Cert,Project 229,resumes/candidate229.pdf,LinkedIn,2026-07-20
+831,1.0,Candidate 230,candidate230@mail.com,9000000230,B.Tech,College 11,1.0,"Machine Learning,Python,Pandas",Python Cert,Project 230,resumes/candidate230.pdf,LinkedIn,2026-07-20
+832,2.0,Candidate 231,candidate231@mail.com,9000000231,B.Tech,College 12,2.0,"Python,SQL,Pandas",Python Cert,Project 231,resumes/candidate231.pdf,LinkedIn,2026-07-20
+833,3.0,Candidate 232,candidate232@mail.com,9000000232,B.Tech,College 13,3.0,"Python,Excel,SQL",Python Cert,Project 232,resumes/candidate232.pdf,LinkedIn,2026-07-20
+834,4.0,Candidate 233,candidate233@mail.com,9000000233,B.Tech,College 14,4.0,"Java,Spring,SQL",Python Cert,Project 233,resumes/candidate233.pdf,LinkedIn,2026-07-20
+835,5.0,Candidate 234,candidate234@mail.com,9000000234,B.Tech,College 15,5.0,"HTML,CSS,JavaScript",Python Cert,Project 234,resumes/candidate234.pdf,LinkedIn,2026-07-20
+836,1.0,Candidate 235,candidate235@mail.com,9000000235,B.Tech,College 16,1.0,"React,JavaScript,HTML",Python Cert,Project 235,resumes/candidate235.pdf,LinkedIn,2026-07-20
+837,2.0,Candidate 236,candidate236@mail.com,9000000236,B.Tech,College 17,2.0,"Power BI,Excel,SQL",Python Cert,Project 236,resumes/candidate236.pdf,LinkedIn,2026-07-20
+838,3.0,Candidate 237,candidate237@mail.com,9000000237,B.Tech,College 18,3.0,"Machine Learning,Python,Pandas",Python Cert,Project 237,resumes/candidate237.pdf,LinkedIn,2026-07-20
+839,4.0,Candidate 238,candidate238@mail.com,9000000238,B.Tech,College 19,4.0,"Python,SQL,Pandas",Python Cert,Project 238,resumes/candidate238.pdf,LinkedIn,2026-07-20
+840,5.0,Candidate 239,candidate239@mail.com,9000000239,B.Tech,College 20,5.0,"Python,Excel,SQL",Python Cert,Project 239,resumes/candidate239.pdf,LinkedIn,2026-07-20
+841,1.0,Candidate 240,candidate240@mail.com,9000000240,B.Tech,College 1,1.0,"Java,Spring,SQL",Python Cert,Project 240,resumes/candidate240.pdf,LinkedIn,2026-07-20
+842,2.0,Candidate 241,candidate241@mail.com,9000000241,B.Tech,College 2,2.0,"HTML,CSS,JavaScript",Python Cert,Project 241,resumes/candidate241.pdf,LinkedIn,2026-07-20
+843,3.0,Candidate 242,candidate242@mail.com,9000000242,B.Tech,College 3,3.0,"React,JavaScript,HTML",Python Cert,Project 242,resumes/candidate242.pdf,LinkedIn,2026-07-20
+844,4.0,Candidate 243,candidate243@mail.com,9000000243,B.Tech,College 4,4.0,"Power BI,Excel,SQL",Python Cert,Project 243,resumes/candidate243.pdf,LinkedIn,2026-07-20
+845,5.0,Candidate 244,candidate244@mail.com,9000000244,B.Tech,College 5,5.0,"Machine Learning,Python,Pandas",Python Cert,Project 244,resumes/candidate244.pdf,LinkedIn,2026-07-20
+846,1.0,Candidate 245,candidate245@mail.com,9000000245,B.Tech,College 6,1.0,"Python,SQL,Pandas",Python Cert,Project 245,resumes/candidate245.pdf,LinkedIn,2026-07-20
+847,2.0,Candidate 246,candidate246@mail.com,9000000246,B.Tech,College 7,2.0,"Python,Excel,SQL",Python Cert,Project 246,resumes/candidate246.pdf,LinkedIn,2026-07-20
+848,3.0,Candidate 247,candidate247@mail.com,9000000247,B.Tech,College 8,3.0,"Java,Spring,SQL",Python Cert,Project 247,resumes/candidate247.pdf,LinkedIn,2026-07-20
+849,4.0,Candidate 248,candidate248@mail.com,9000000248,B.Tech,College 9,4.0,"HTML,CSS,JavaScript",Python Cert,Project 248,resumes/candidate248.pdf,LinkedIn,2026-07-20
+850,5.0,Candidate 249,candidate249@mail.com,9000000249,B.Tech,College 10,5.0,"React,JavaScript,HTML",Python Cert,Project 249,resumes/candidate249.pdf,LinkedIn,2026-07-20
+851,1.0,Candidate 250,candidate250@mail.com,9000000250,B.Tech,College 11,1.0,"Power BI,Excel,SQL",Python Cert,Project 250,resumes/candidate250.pdf,LinkedIn,2026-07-20
+852,2.0,Candidate 251,candidate251@mail.com,9000000251,B.Tech,College 12,2.0,"Machine Learning,Python,Pandas",Python Cert,Project 251,resumes/candidate251.pdf,LinkedIn,2026-07-20
+853,3.0,Candidate 252,candidate252@mail.com,9000000252,B.Tech,College 13,3.0,"Python,SQL,Pandas",Python Cert,Project 252,resumes/candidate252.pdf,LinkedIn,2026-07-20
+854,4.0,Candidate 253,candidate253@mail.com,9000000253,B.Tech,College 14,4.0,"Python,Excel,SQL",Python Cert,Project 253,resumes/candidate253.pdf,LinkedIn,2026-07-20
+855,5.0,Candidate 254,candidate254@mail.com,9000000254,B.Tech,College 15,5.0,"Java,Spring,SQL",Python Cert,Project 254,resumes/candidate254.pdf,LinkedIn,2026-07-20
+856,1.0,Candidate 255,candidate255@mail.com,9000000255,B.Tech,College 16,1.0,"HTML,CSS,JavaScript",Python Cert,Project 255,resumes/candidate255.pdf,LinkedIn,2026-07-20
+857,2.0,Candidate 256,candidate256@mail.com,9000000256,B.Tech,College 17,2.0,"React,JavaScript,HTML",Python Cert,Project 256,resumes/candidate256.pdf,LinkedIn,2026-07-20
+858,3.0,Candidate 257,candidate257@mail.com,9000000257,B.Tech,College 18,3.0,"Power BI,Excel,SQL",Python Cert,Project 257,resumes/candidate257.pdf,LinkedIn,2026-07-20
+859,4.0,Candidate 258,candidate258@mail.com,9000000258,B.Tech,College 19,4.0,"Machine Learning,Python,Pandas",Python Cert,Project 258,resumes/candidate258.pdf,LinkedIn,2026-07-20
+860,5.0,Candidate 259,candidate259@mail.com,9000000259,B.Tech,College 20,5.0,"Python,SQL,Pandas",Python Cert,Project 259,resumes/candidate259.pdf,LinkedIn,2026-07-20
+861,1.0,Candidate 260,candidate260@mail.com,9000000260,B.Tech,College 1,1.0,"Python,Excel,SQL",Python Cert,Project 260,resumes/candidate260.pdf,LinkedIn,2026-07-20
+862,2.0,Candidate 261,candidate261@mail.com,9000000261,B.Tech,College 2,2.0,"Java,Spring,SQL",Python Cert,Project 261,resumes/candidate261.pdf,LinkedIn,2026-07-20
+863,3.0,Candidate 262,candidate262@mail.com,9000000262,B.Tech,College 3,3.0,"HTML,CSS,JavaScript",Python Cert,Project 262,resumes/candidate262.pdf,LinkedIn,2026-07-20
+864,4.0,Candidate 263,candidate263@mail.com,9000000263,B.Tech,College 4,4.0,"React,JavaScript,HTML",Python Cert,Project 263,resumes/candidate263.pdf,LinkedIn,2026-07-20
+865,5.0,Candidate 264,candidate264@mail.com,9000000264,B.Tech,College 5,5.0,"Power BI,Excel,SQL",Python Cert,Project 264,resumes/candidate264.pdf,LinkedIn,2026-07-20
+866,1.0,Candidate 265,candidate265@mail.com,9000000265,B.Tech,College 6,1.0,"Machine Learning,Python,Pandas",Python Cert,Project 265,resumes/candidate265.pdf,LinkedIn,2026-07-20
+867,2.0,Candidate 266,candidate266@mail.com,9000000266,B.Tech,College 7,2.0,"Python,SQL,Pandas",Python Cert,Project 266,resumes/candidate266.pdf,LinkedIn,2026-07-20
+868,3.0,Candidate 267,candidate267@mail.com,9000000267,B.Tech,College 8,3.0,"Python,Excel,SQL",Python Cert,Project 267,resumes/candidate267.pdf,LinkedIn,2026-07-20
+869,4.0,Candidate 268,candidate268@mail.com,9000000268,B.Tech,College 9,4.0,"Java,Spring,SQL",Python Cert,Project 268,resumes/candidate268.pdf,LinkedIn,2026-07-20
+870,5.0,Candidate 269,candidate269@mail.com,9000000269,B.Tech,College 10,5.0,"HTML,CSS,JavaScript",Python Cert,Project 269,resumes/candidate269.pdf,LinkedIn,2026-07-20
+871,1.0,Candidate 270,candidate270@mail.com,9000000270,B.Tech,College 11,1.0,"React,JavaScript,HTML",Python Cert,Project 270,resumes/candidate270.pdf,LinkedIn,2026-07-20
+872,2.0,Candidate 271,candidate271@mail.com,9000000271,B.Tech,College 12,2.0,"Power BI,Excel,SQL",Python Cert,Project 271,resumes/candidate271.pdf,LinkedIn,2026-07-20
+873,3.0,Candidate 272,candidate272@mail.com,9000000272,B.Tech,College 13,3.0,"Machine Learning,Python,Pandas",Python Cert,Project 272,resumes/candidate272.pdf,LinkedIn,2026-07-20
+874,4.0,Candidate 273,candidate273@mail.com,9000000273,B.Tech,College 14,4.0,"Python,SQL,Pandas",Python Cert,Project 273,resumes/candidate273.pdf,LinkedIn,2026-07-20
+875,5.0,Candidate 274,candidate274@mail.com,9000000274,B.Tech,College 15,5.0,"Python,Excel,SQL",Python Cert,Project 274,resumes/candidate274.pdf,LinkedIn,2026-07-20
+876,1.0,Candidate 275,candidate275@mail.com,9000000275,B.Tech,College 16,1.0,"Java,Spring,SQL",Python Cert,Project 275,resumes/candidate275.pdf,LinkedIn,2026-07-20
+877,2.0,Candidate 276,candidate276@mail.com,9000000276,B.Tech,College 17,2.0,"HTML,CSS,JavaScript",Python Cert,Project 276,resumes/candidate276.pdf,LinkedIn,2026-07-20
+878,3.0,Candidate 277,candidate277@mail.com,9000000277,B.Tech,College 18,3.0,"React,JavaScript,HTML",Python Cert,Project 277,resumes/candidate277.pdf,LinkedIn,2026-07-20
+879,4.0,Candidate 278,candidate278@mail.com,9000000278,B.Tech,College 19,4.0,"Power BI,Excel,SQL",Python Cert,Project 278,resumes/candidate278.pdf,LinkedIn,2026-07-20
+880,5.0,Candidate 279,candidate279@mail.com,9000000279,B.Tech,College 20,5.0,"Machine Learning,Python,Pandas",Python Cert,Project 279,resumes/candidate279.pdf,LinkedIn,2026-07-20
+881,1.0,Candidate 280,candidate280@mail.com,9000000280,B.Tech,College 1,1.0,"Python,SQL,Pandas",Python Cert,Project 280,resumes/candidate280.pdf,LinkedIn,2026-07-20
+882,2.0,Candidate 281,candidate281@mail.com,9000000281,B.Tech,College 2,2.0,"Python,Excel,SQL",Python Cert,Project 281,resumes/candidate281.pdf,LinkedIn,2026-07-20
+883,3.0,Candidate 282,candidate282@mail.com,9000000282,B.Tech,College 3,3.0,"Java,Spring,SQL",Python Cert,Project 282,resumes/candidate282.pdf,LinkedIn,2026-07-20
+884,4.0,Candidate 283,candidate283@mail.com,9000000283,B.Tech,College 4,4.0,"HTML,CSS,JavaScript",Python Cert,Project 283,resumes/candidate283.pdf,LinkedIn,2026-07-20
+885,5.0,Candidate 284,candidate284@mail.com,9000000284,B.Tech,College 5,5.0,"React,JavaScript,HTML",Python Cert,Project 284,resumes/candidate284.pdf,LinkedIn,2026-07-20
+886,1.0,Candidate 285,candidate285@mail.com,9000000285,B.Tech,College 6,1.0,"Power BI,Excel,SQL",Python Cert,Project 285,resumes/candidate285.pdf,LinkedIn,2026-07-20
+887,2.0,Candidate 286,candidate286@mail.com,9000000286,B.Tech,College 7,2.0,"Machine Learning,Python,Pandas",Python Cert,Project 286,resumes/candidate286.pdf,LinkedIn,2026-07-20
+888,3.0,Candidate 287,candidate287@mail.com,9000000287,B.Tech,College 8,3.0,"Python,SQL,Pandas",Python Cert,Project 287,resumes/candidate287.pdf,LinkedIn,2026-07-20
+889,4.0,Candidate 288,candidate288@mail.com,9000000288,B.Tech,College 9,4.0,"Python,Excel,SQL",Python Cert,Project 288,resumes/candidate288.pdf,LinkedIn,2026-07-20
+890,5.0,Candidate 289,candidate289@mail.com,9000000289,B.Tech,College 10,5.0,"Java,Spring,SQL",Python Cert,Project 289,resumes/candidate289.pdf,LinkedIn,2026-07-20
+891,1.0,Candidate 290,candidate290@mail.com,9000000290,B.Tech,College 11,1.0,"HTML,CSS,JavaScript",Python Cert,Project 290,resumes/candidate290.pdf,LinkedIn,2026-07-20
+892,2.0,Candidate 291,candidate291@mail.com,9000000291,B.Tech,College 12,2.0,"React,JavaScript,HTML",Python Cert,Project 291,resumes/candidate291.pdf,LinkedIn,2026-07-20
+893,3.0,Candidate 292,candidate292@mail.com,9000000292,B.Tech,College 13,3.0,"Power BI,Excel,SQL",Python Cert,Project 292,resumes/candidate292.pdf,LinkedIn,2026-07-20
+894,4.0,Candidate 293,candidate293@mail.com,9000000293,B.Tech,College 14,4.0,"Machine Learning,Python,Pandas",Python Cert,Project 293,resumes/candidate293.pdf,LinkedIn,2026-07-20
+895,5.0,Candidate 294,candidate294@mail.com,9000000294,B.Tech,College 15,5.0,"Python,SQL,Pandas",Python Cert,Project 294,resumes/candidate294.pdf,LinkedIn,2026-07-20
+896,1.0,Candidate 295,candidate295@mail.com,9000000295,B.Tech,College 16,1.0,"Python,Excel,SQL",Python Cert,Project 295,resumes/candidate295.pdf,LinkedIn,2026-07-20
+897,2.0,Candidate 296,candidate296@mail.com,9000000296,B.Tech,College 17,2.0,"Java,Spring,SQL",Python Cert,Project 296,resumes/candidate296.pdf,LinkedIn,2026-07-20
+898,3.0,Candidate 297,candidate297@mail.com,9000000297,B.Tech,College 18,3.0,"HTML,CSS,JavaScript",Python Cert,Project 297,resumes/candidate297.pdf,LinkedIn,2026-07-20
+899,4.0,Candidate 298,candidate298@mail.com,9000000298,B.Tech,College 19,4.0,"React,JavaScript,HTML",Python Cert,Project 298,resumes/candidate298.pdf,LinkedIn,2026-07-20
+900,5.0,Candidate 299,candidate299@mail.com,9000000299,B.Tech,College 20,5.0,"Power BI,Excel,SQL",Python Cert,Project 299,resumes/candidate299.pdf,LinkedIn,2026-07-20
+901,1.0,Candidate 300,candidate300@mail.com,9000000300,B.Tech,College 1,1.0,"Machine Learning,Python,Pandas",Python Cert,Project 300,resumes/candidate300.pdf,LinkedIn,2026-07-20
+902,,Rahul Sharma,rahul.sharma@gmail.com,9876543210,B.Tech CSE,Vardhaman College of Engineering,2.0,"Python, SQL, Machine Learning",AWS Cloud Practitioner,HireSense Recruitment System,C:/Users/sreej/OneDrive/Desktop/Res/Freshers_Resume__Copy_ (5).pdf,LinkedIn,

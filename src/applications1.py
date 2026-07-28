@@ -212,6 +212,20 @@ class Applications:
             self.table.column(col, width=220, anchor="center")
 
         self.table.pack(fill="both", expand=True, padx=15, pady=15)
+        style = ttk.Style()
+
+        style.theme_use("clam")
+
+        style.configure(
+            "Treeview",
+            rowheight=30,
+            font=("Segoe UI", 11)
+        )
+
+        style.configure(
+            "Treeview.Heading",
+            font=("Segoe UI", 11, "bold")
+        )
 
         self.table.bind("<ButtonRelease-1>", self.select_application)
 
@@ -221,17 +235,17 @@ class Applications:
             "SELECT candidate_id, name FROM candidates"
         )
 
-        print(candidates)
+        
 
         self.candidate_map = {}
 
         candidate_names = []
 
         for row in candidates:
-            print(row) 
+             
             candidate_names.append(row["name"])
             self.candidate_map[row["name"]] = row["candidate_id"]
-        print(candidate_names) 
+         
 
         self.candidate.configure(values=candidate_names)
 
@@ -239,7 +253,7 @@ class Applications:
             "SELECT job_id, job_title FROM jobs"
         )
 
-        print(jobs)
+        
 
 
         self.job_map = {}
@@ -247,11 +261,11 @@ class Applications:
         job_titles = []
 
         for row in jobs:
-            print(row)  
+              
             job_titles.append(row["job_title"])
             self.job_map[row["job_title"]] = row["job_id"]
 
-        print(job_titles)       
+              
 
         self.job.configure(values=job_titles)
 
@@ -275,7 +289,7 @@ class Applications:
             job_id = self.job_map[job_title]
 
             query = """
-            INSERT INTO applications
+            INSERT INTO applications1
             (
                 candidate_id,
                 job_id,
@@ -299,6 +313,7 @@ class Applications:
             )
 
             self.load_applications()
+            self.clear_fields()
 
         except Exception as e:
 
@@ -309,23 +324,158 @@ class Applications:
 
 
     def select_application(self, event):
-        pass
+
+        selected = self.table.focus()
+
+        if not selected:
+            return
+
+        values = self.table.item(selected)["values"]
+
+        self.selected_id = values[0]
+
+        self.candidate.set(values[1])
+
+        self.job.set(values[2])
+
+        self.status.set(values[3])
 
 
     def search_application(self):
-        pass
+
+        keyword = self.search.get().lower()
+
+        for item in self.table.get_children():
+
+            values = self.table.item(item)["values"]
+
+            if keyword in str(values).lower():
+
+                self.table.selection_set(item)
+
+                self.table.focus(item)
+
+                self.table.see(item)
+
+                return
+
+        messagebox.showinfo(
+            "Search",
+            "Application not found."
+        )
 
 
     def update_application(self):
-        pass
+        
+
+        try:
+
+            if not hasattr(self, "selected_id"):
+
+                messagebox.showwarning(
+                    "Warning",
+                    "Select an application first."
+                )
+                return
+
+            candidate_id = self.candidate_map[self.candidate.get()]
+            job_id = self.job_map[self.job.get()]
+            status = self.status.get()
+
+            query = """
+            UPDATE applications1
+            SET
+                candidate_id=%s,
+                job_id=%s,
+                status=%s
+            WHERE application_id=%s
+            """
+
+            self.db.execute(
+                query,
+                (
+                    candidate_id,
+                    job_id,
+                    status,
+                    self.selected_id
+                )
+            )
+
+            messagebox.showinfo(
+                "Success",
+                "Application Updated Successfully."
+            )
+
+            self.load_applications()
+            self.clear_fields()
+
+        except Exception as e:
+
+            messagebox.showerror(
+                "Error",
+                str(e)
+            )
 
 
     def delete_application(self):
-        pass
+
+        try:
+
+            if not hasattr(self, "selected_id"):
+
+                messagebox.showwarning(
+                    "Warning",
+                    "Select an application first."
+                )
+                return
+
+            answer = messagebox.askyesno(
+                "Delete",
+                "Delete this application?"
+            )
+
+            if not answer:
+                return
+
+            query = """
+            DELETE FROM applications1
+            WHERE application_id=%s
+            """
+
+            self.db.execute(
+                query,
+                (self.selected_id,)
+            )
+
+            messagebox.showinfo(
+                "Success",
+                "Application Deleted Successfully."
+            )
+
+            self.load_applications()
+
+            self.clear_fields()
+
+        except Exception as e:
+
+            messagebox.showerror(
+                "Error",
+                str(e)
+            )
 
 
     def clear_fields(self):
-        pass
+
+        self.candidate.set("")
+
+        self.job.set("")
+
+        self.status.set("Applied")
+
+        self.search.delete(0, "end")
+
+        if hasattr(self, "selected_id"):
+            del self.selected_id
 
 
     def load_applications(self):
@@ -340,7 +490,7 @@ class Applications:
             j.job_title,
             a.status
 
-        FROM applications a
+        FROM applications1 a
 
         JOIN candidates c
         ON a.candidate_id = c.candidate_id
@@ -352,8 +502,7 @@ class Applications:
         """
 
         rows = self.db.fetch_all(query)
-        print("Applications returned:", rows)
-        print("Number of rows:", len(rows))
+        
 
         for row in rows:
 

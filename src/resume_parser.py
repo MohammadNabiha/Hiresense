@@ -1,159 +1,150 @@
+import customtkinter as ctk
+from tkinter import filedialog, messagebox
 import pdfplumber
-import docx
-import re
+import os
+
+
 class ResumeParser:
 
-    def __init__(self, file_path):
-        self.file_path = file_path
+    def __init__(self, window):
 
-    def extract_pdf_text(self):
+        self.window = window
 
-        text = ""
+        self.window.title("HireSense - Resume Parser")
+        self.window.state("zoomed")
+        self.window.configure(fg_color="#EEF3F9")
 
-        with pdfplumber.open(self.file_path) as pdf:
+        self.create_widgets()
 
-            for page in pdf.pages:
-                page_text = page.extract_text()
+    def create_widgets(self):
 
-                if page_text:
-                    text += page_text + "\n"
-
-        return text
-
-    def extract_docx_text(self):
-
-        doc = docx.Document(self.file_path)
-
-        text = ""
-
-        for para in doc.paragraphs:
-            text += para.text + "\n"
-
-        return text
-
-    def extract_text(self):
-
-        if self.file_path.endswith(".pdf"):
-            return self.extract_pdf_text()
-
-        elif self.file_path.endswith(".docx"):
-            return self.extract_docx_text()
-
-        else:
-            return ""
-
-    def extract_email(self, text):
-
-        match = re.search(
-            r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}",
-            text
+        header = ctk.CTkFrame(
+            self.window,
+            height=70,
+            fg_color="white",
+            corner_radius=15
         )
 
-        if match:
-            return match.group()
+        header.pack(fill="x", padx=20, pady=20)
 
-        return ""
+        ctk.CTkLabel(
+            header,
+            text="Resume Parser",
+            font=("Segoe UI", 28, "bold"),
+            text_color="#17375E"
+        ).pack(side="left", padx=20)
 
-    def extract_phone(self, text):
-
-        match = re.search(
-            r"(\+91[- ]?)?[6-9]\d{9}",
-            text
+        body = ctk.CTkFrame(
+            self.window,
+            fg_color="white",
+            corner_radius=15
         )
 
-        if match:
-            return match.group()
+        body.pack(fill="both", expand=True, padx=20, pady=20)
 
-        return ""
+        ctk.CTkButton(
+            body,
+            text="Upload Resume (PDF)",
+            width=250,
+            height=45,
+            command=self.open_resume
+        ).pack(pady=20)
 
-    def extract_name(self, text):
-
-        lines = text.split("\n")
-
-        for line in lines:
-
-            line = line.strip()
-
-            if len(line) > 2:
-                return line
-
-        return ""
-
-    def extract_skills(self, text):
-
-        skills_list = [
-
-            "Python",
-            "Java",
-            "SQL",
-            "HTML",
-            "CSS",
-            "JavaScript",
-            "C",
-            "C++",
-            "Machine Learning",
-            "Data Analysis",
-            "Pandas",
-            "NumPy",
-            "Flask",
-            "Django",
-            "MySQL",
-            "Excel",
-            "Tableau",
-            "Power BI",
-            "Git"
-
-        ]
-
-        found = []
-
-        text = text.lower()
-
-        for skill in skills_list:
-
-            if skill.lower() in text:
-                found.append(skill)
-
-        return ", ".join(found)
-
-
-    def extract_experience(self, text):
-
-        match = re.search(
-            r"(\d+)\+?\s*(years|year)",
-            text,
-            re.IGNORECASE
+        self.output = ctk.CTkTextbox(
+            body,
+            width=900,
+            height=500
         )
 
-        if match:
-            return match.group()
+        self.output.pack(padx=20, pady=20)
 
-        return "Fresher"
+    def open_resume(self):
+
+        file = filedialog.askopenfilename(
+
+            filetypes=[
+                ("PDF Files", "*.pdf")
+            ]
+        )
+
+        if not file:
+            return
+
+        self.parse_resume(file)
+
+    def parse_resume(self, filepath):
+
+        try:
+
+            text = ""
+
+            with pdfplumber.open(filepath) as pdf:
+
+                for page in pdf.pages:
+                    page_text = page.extract_text()
+
+                    if page_text:
+                        text += page_text + "\n"
+
+            skills = []
+
+            keywords = [
+                "Python",
+                "Java",
+                "SQL",
+                "MySQL",
+                "HTML",
+                "CSS",
+                "JavaScript",
+                "Flask",
+                "Django",
+                "Excel",
+                "Machine Learning",
+                "Pandas",
+                "NumPy",
+                "Tableau"
+            ]
+
+            for skill in keywords:
+
+                if skill.lower() in text.lower():
+                    skills.append(skill)
+
+            self.output.delete("1.0", "end")
+
+            self.output.insert(
+                "end",
+                f"Resume File:\n{os.path.basename(filepath)}\n\n"
+            )
+
+            self.output.insert(
+                "end",
+                "Detected Skills:\n\n"
+            )
+
+            if skills:
+
+                self.output.insert("end", f"Total Skills Found : {len(skills)}\n\n")
+
+                for s in skills:
+                    self.output.insert("end", f"✔ {s}\n")
+
+            else:
+
+                self.output.insert("end", "No predefined skills detected.")
+
+        except Exception as e:
+
+            messagebox.showerror(
+                "Error",
+                str(e)
+            )
 
 
-    def extract_education(self, text):
+if __name__ == "__main__":
 
-        education_keywords = [
+    root = ctk.CTk()
 
-            "B.Tech",
-            "B.E",
-            "M.Tech",
-            "MCA",
-            "MBA",
-            "B.Sc",
-            "M.Sc",
-            "BCA"
+    ResumeParser(root)
 
-        ]
-
-        for edu in education_keywords:
-
-            if edu.lower() in text.lower():
-                return edu
-
-        return ""
-
-    
-
-
-    
+    root.mainloop()
